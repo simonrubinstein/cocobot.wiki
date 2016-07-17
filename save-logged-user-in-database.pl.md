@@ -18,11 +18,11 @@ Lancer le logiciel [Terminal](http://fr.wikipedia.org/wiki/Gnome_Terminal) pour 
 Pour lancer le Terminal, cliquer tout en haut à droite de l'écran sur le logo Ubuntu. Ensuite taper le mot « terminal » dans la zone de recherche :
 
 ![http://cocobot.googlecode.com/svn/wiki/terminal.png](http://cocobot.googlecode.com/svn/wiki/terminal.png)
-
+![cc](cc)
 
 Taper la commande suivante pour installer certains logiciels :
 ```
-sudo apt-get install subversion libconfig-general-perl libwww-perl libdbd-sqlite3-perl libnet-xmpp-perl mysql-server git librivescript-perl
+sudo apt-get install libconfig-general-perl libwww-perl libdbd-sqlite3-perl libnet-xmpp-perl mysql-server git librivescript-perl
 ```
 
 À l'installation de MySQL, le programme d'installation demande un mot de passe pour l'utilisateur « root ». Dans cet exemple le mot de passe « toto » a été donné.
