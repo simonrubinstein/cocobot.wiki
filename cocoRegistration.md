@@ -61,7 +61,7 @@ Rentrer un numéro de carte bancaire, une date de fin de validité et un cryptog
 
 Une nouvelle page s'affiche en cas de réussite du paiement :
 
-![Réussite du paiement](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-payment-success.png)
+![Réussite du paiement](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-subscribe/coco-payment-success.png)
 
 Fermer la fenêtre précédente et retourner sur la fenêtre de chat. Sélectionner un pseudo et cliquer sur le bouton _info_ qui est en forme de point d'interrogation. Si trois lignes s'affichent dans la fenêtre de chat cela signifie que la souscription au _pack Premium_ est activé :
 
