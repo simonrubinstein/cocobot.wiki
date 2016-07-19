@@ -53,7 +53,7 @@ Cliquer sur « 1 mois : 5 € » :
 
 Rentrer une adresse e-mail dans le champ correspondant afin de recevoir un reçu de paiement :
 
-![Entrer une adresse électronique](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-input-confirmation-e-mail.png)
+![Entrer une adresse électronique](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-subscribe/coco-input-confirmation-email.png)
 
 Rentrer un numéro de carte bancaire, une date de fin de validité et un cryptogramme visuel. Puis cliquer le bouton « Valider » pour valider le paiement :
 
