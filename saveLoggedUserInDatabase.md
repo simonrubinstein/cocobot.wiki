@@ -107,7 +107,7 @@ Une fois l'éditeur _nano_ lancé, presser sur la touche directionnelle bas pour
 
 Ensuite taper les touches _Ctrl + X_ pour quitter l'éditeur _nano_. Le message «  Sauver l'espace modifié (RÉPONDRE « Non » EFFACERA LES CHANGEMENTS) ? » s'affichera alors. Presser la touche _O_ puis ensuite la touche _entrée_ pour sauvegarder :
 
-![nano-sauver-l-espace-modifie.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/saveLoggedUserInDatabase/nano-sauver-l-espace-modifie.png)
+![nano-sauver-l-espace-modifie.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/saveLoggedUserInDatabase/nano-sauver-l-espace-modife.png)
 
 Pour vérifier si la table de configuration du programme _cron_ est bien paramétrée taper la commande :
 ```
@@ -137,7 +137,7 @@ tail -f ~/cocobot/var/logs/2012-12-07_save-logged-user-in-database.pl.log
 
 Si vous voyez un résultat semblable à cette capture d'écran, alors le script « save-logged-user-in-database.pl » fonctionne :
 
-![tail-f-log.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/saveLoggedUserInDatabase/tail-f-log.png)
+![tail-f-log.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/saveLoggedUserInDatabase/tail-f-log.png)
 
 
 Taper CTRL + C pour stopper la [commande tail](http://fr.wikipedia.org/wiki/Tail_%28Unix%29). Et maintenant vous pouvez utiliser la commande « db-search.pl » pour consulter la base de données.
