@@ -2,7 +2,7 @@
 
 Cette page explique l'installation et l'utilisation pas à pas du script « save-logged-user-in-database.pl ».
 
-Le script « save-logged-user-in-database.pl » créé un bot qui se connecte sur Coco.fr et va lire la liste des pseudos connectés sur le chat plusieurs fois par minutes, puis enregistre toutes les connexions et déconnexions des pseudos dans une base de données MySQL. Le script est prévu pour fonctionner 24 heures sur 24 et sept jours sur sept et nécessite de souscrire un abonnement Premium payant sur Coco.fr. [Lire la documentation sur comment souscrire à un abonnement Premium sur le site Coco.fr](cocoRegistration.md).
+Le script « save-logged-user-in-database.pl » créé un bot qui se connecte sur Coco.fr et va lire la liste des pseudos connectés sur le chat plusieurs fois par minutes, puis enregistre toutes les connexions et déconnexions des pseudos dans une base de données MySQL. Le script est prévu pour fonctionner 24 heures sur 24 et sept jours sur sept et nécessite de souscrire un abonnement Premium payant sur Coco.fr. [Lire la documentation sur comment souscrire à un abonnement Premium sur le site Coco.fr](cocoRegistration).
 
 Cette documentation se base sur le système d'exploitation [Ubuntu 12.10 Desktop](http://www.ubuntu-fr.org/telechargement), donc pour installer ce script un système d'exploitation Ubuntu 12.10 Desktop est requis.
 
