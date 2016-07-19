@@ -67,6 +67,8 @@ Fermer la fenêtre précédente et retourner sur la fenêtre de chat. Sélection
 
 ![Résultat du bouton info](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-subscribe/coco-info.png)
 
+Si le bouton _info_ ne fonctionne pas, fermer la fenêtre de _tchat_ et reconnectez-vous.
+
 ## Récupération des valeurs de « myavatar »  et « mypass » ##
 
 L'utilisateur est authentifié par deux valeurs, appelées « myavatar »  et « mypass », concaténées et contenues dans le cookie portant le nom « samedi ».
