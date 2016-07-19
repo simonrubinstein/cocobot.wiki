@@ -80,13 +80,13 @@ Le script peut prendre quelques secondes ou minutes avant de rendre la main.
 
 L'objectif est de lancer le script « save-logged-user-in-database.pl » toutes les minutes. Pour cela nous allons configurer le programme [cron](http://fr.wikipedia.org/wiki/Cron) pour qu'il exécute le script « save-logged-user-in-database.pl » toutes les minutes.
 
-Tout d'abord vous devez récupérer les valeurs de « myavatar » et « mypass » d'un compte ayant un abonnement payant Premium. Lire la documentation sur [comment souscrire à un abonnement Premium sur le site Coco.fr et récupérer les valeurs de « myavatar » et « mypass »](cocoRegistration.md).
+Tout d'abord vous devez récupérer les valeurs de « myavatar » et « mypass » d'un compte ayant un abonnement payant Premium. Lire la documentation sur [comment souscrire à un abonnement Premium sur le site Coco.fr et récupérer les valeurs de « myavatar » et « mypass »](cocoRegistration).
 
 Dans notre exemple nous utiliserons :
   * « myavatar » correspond à la valeur « 816356817 »
   * « mypass » correspond à la valeur « XYZPAHPFLFRIEBWDNDZD ».
 
-Ces valeurs de « myavatar » et « mypass » sont données uniquement à titre d'exemple et ne fonctionneront pas. Vous [devez souscrire à un abonnement Premium](cocoRegistration.md) de cinq euros par mois.
+Ces valeurs de « myavatar » et « mypass » sont données uniquement à titre d'exemple et ne fonctionneront pas. Vous [devez souscrire à un abonnement Premium](cocoRegistration) de cinq euros par mois.
 
 Nous allons lancer [le programme crontab](http://fr.wikipedia.org/wiki/Crontab) qui permet d'éditer des tables de configuration du programme _cron_.
 
@@ -185,4 +185,4 @@ save-logged-user-in-database.pl [-A] -x maxOfLoop -S seconds -a myavatar -p mypa
   * **-d**  : Affiche des messages de debug.
   * **-D**  : Affiche davantage de messages de debug.
   * **-w**  : Affiche les logs dans un fichier.
-  * **-A**  : Active les alertes. Permet d'envoyer des messages XMPP ou écrire aux utilisateurs connectés sur le tchat en se basant sur le fichier « alert.conf ». [Lire la page sur les alertes](LesAlertes.md).
+  * **-A**  : Active les alertes. Permet d'envoyer des messages XMPP ou écrire aux utilisateurs connectés sur le tchat en se basant sur le fichier « alert.conf ». [Lire la page sur les alertes](LesAlertes).
