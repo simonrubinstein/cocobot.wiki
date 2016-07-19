@@ -32,7 +32,7 @@ Rentrer une adresse e-mail dans la boîte de dialogue venant de s'ouvrir :
 
 Se rendre dans sa messagerie, ouvrir le courriel reçu de « contact@coco.fr » et cliquer sur le lien hypertexte de validation de l'adresse e-mail rentrée :
 
-![Valider l'adresse électronique](http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-gmail.png)
+![Valider l'adresse électronique](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/coco-subscribe/coco-gmail.png)
 
 Après le clic le sur le lien hypertexte de validation, une page web s'affiche informant du succès de la validation :
 
