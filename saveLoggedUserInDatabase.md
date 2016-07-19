@@ -17,7 +17,7 @@ Lancer le logiciel [Terminal](http://fr.wikipedia.org/wiki/Gnome_Terminal) pour 
 
 Pour lancer le Terminal, cliquer tout en haut à droite de l'écran sur le logo Ubuntu. Ensuite taper le mot « terminal » dans la zone de recherche :
 
-![Photo GNOME Terminal](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/terminal.png)
+![Photo GNOME Terminal](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/terminal.png)
 
 
 Taper la commande suivante pour installer certains logiciels :
@@ -46,7 +46,7 @@ FLUSH PRIVILEGES;
 exit
 ```
 
-![MySQL ajout d'un utilisateur](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/mysql-add-user.png)
+![MySQL ajout d'un utilisateur](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/mysql-add-user.png)
 
 Pour utiliser une autre base de données MySQL, un autre utilisateur ou un autre mot de passe, le fichier « database.conf » doit-être modifié en conséquence :
 ```
@@ -96,7 +96,7 @@ crontab -e
 
 À la première utilisation, le programme _crontab_ vous demande quel éditeur texte vous allez utiliser. Sélectionner le choix conseillé en tapant sur la touche _2_ du clavier pour choisir l'éditeur [nano](http://fr.wikipedia.org/wiki/GNU_nano)] :
 
-![select-editor.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/select-editor.png)
+![select-editor.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/select-editor.png)
 
 Une fois l'éditeur _nano_ lancé, presser sur la touche directionnelle bas pour se rendre tout à la fin du texte et insérer la ligne suivante :
 
@@ -106,7 +106,7 @@ Une fois l'éditeur _nano_ lancé, presser sur la touche directionnelle bas pour
 
 Ensuite taper les touches _Ctrl + X_ pour quitter l'éditeur _nano_. Le message «  Sauver l'espace modifié (RÉPONDRE « Non » EFFACERA LES CHANGEMENTS) ? » s'affichera alors. Presser la touche _O_ puis ensuite la touche _entrée_ pour sauvegarder :
 
-![nano-sauver-l-espace-modifie.png](nano-sauver-l-espace-modifie.png)
+![nano-sauver-l-espace-modifie.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/nano-sauver-l-espace-modifie.png)
 
 Pour vérifier si la table de configuration du programme _cron_ est bien paramétrée taper la commande :
 ```
@@ -115,7 +115,7 @@ crontab -l
 
 Si la table de configuration du programme _cron_ est bien paramétrée vous devriez voir ce résultat :
 
-![crontab-l.png](crontab-l.png)
+![crontab-l.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/crontab-l.png)
 
 Voici une explication des paramètres passés au script « save-logged-user-in-database.pl » :
   * -s M : le pseudo créé sera toujours un pseudo homme.
