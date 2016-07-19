@@ -46,7 +46,7 @@ FLUSH PRIVILEGES;
 exit
 ```
 
-![MySQL ajout d'un utilisateur](mysql-add-user.png)
+![MySQL ajout d'un utilisateur](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/mysql-add-user.png)
 
 Pour utiliser une autre base de données MySQL, un autre utilisateur ou un autre mot de passe, le fichier « database.conf » doit-être modifié en conséquence :
 ```
@@ -96,7 +96,7 @@ crontab -e
 
 À la première utilisation, le programme _crontab_ vous demande quel éditeur texte vous allez utiliser. Sélectionner le choix conseillé en tapant sur la touche _2_ du clavier pour choisir l'éditeur [nano](http://fr.wikipedia.org/wiki/GNU_nano)] :
 
-![select-editor.png](select-editor.png)
+![select-editor.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/select-editor.png)
 
 Une fois l'éditeur _nano_ lancé, presser sur la touche directionnelle bas pour se rendre tout à la fin du texte et insérer la ligne suivante :
 
@@ -136,7 +136,7 @@ tail -f ~/cocobot-read-only/var/logs/2012-12-07_save-logged-user-in-database.pl.
 
 Si vous voyez un résultat semblable à cette capture d'écran, alors le script « save-logged-user-in-database.pl » fonctionne :
 
-![tail-f-log.png](tail-f-log.png)
+![tail-f-log.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/tail-f-log.png)
 
 
 Taper CTRL + C pour stopper la [commande tail](http://fr.wikipedia.org/wiki/Tail_%28Unix%29). Et maintenant vous pouvez utiliser la commande « db-search.pl » pour consulter la base de données.
