@@ -40,6 +40,7 @@ Les directives conditions utilisent les propriétés de l'objet _Cocoweb::user::
   * isRecent : 1 si l'utilisateur vient de se connecter sur le tchat ou de se reconnecter en changeant certaines propriétés, comme le pseudo, l'âge, le sexe, ...
   * ISP : le FAI utilisé comme « Free SAS », « Orange » ou « SFR ».
   * town : le point de connexion. Exemples : « FR- Neuilly-sur-seine », « FR- Paris », « FR- Sevran" », ...
+  * isMessageWasSent : l'utilisateur a envoyé au moins un message.
 
 Plusieurs directives _condition_ peuvent se suivre. L'alerte est déclenchée si au moins une des directives _condition_ est vraie.
 
@@ -161,6 +162,26 @@ La directive _write_ peut-être aussi spécifier un fichier texte si la chaîne 
 ```
 Le fichier texte doit se trouver dans le répertoire « ~/cocobot/conf » et comporter un message par ligne. Un message sera sélectionné au hasard.
 
+## La section `<RiveScript>` ##
+
+La section `<RiveScript>` sert à déclarer le gestionnaire de l'alerte pouvant répondre aux Internautes ayant envoyés des messages au robot connecté. Le langage RiveScript est utilisé, ce langage de script est destiné à faciliter le développement de chatbots interactifs.
+
+Exemple d'alerte répondant aux messages des pseudos femmes. Dans la condition, la propriété de l'utilisateur _isMessageWasSent_ est testé pour savoir si l'utilisateur a envoyé un message au robot :+1: 
+
+```
+  <alert>
+    enable    = 1 
+    condition = ($mysex eq "2" or $mysex eq "7") and $isMessageWasSent eq '1' 
+    transport = RiveScript
+    recipient = chatbot 
+  </alert>
+  <RiveScript>
+    name       = chatbot 
+    repliesdir = rivescript/replies 
+  </RiveScript>
+```
+
+La directive _repliesdir_ contient le nom du dossier contenant les fichiers écrits en langage RiveScript. Ce dossier doit être localisé dans le répertoire le répertoire « ~/cocobot/conf/rivescript »
 
 ### Log de messages envoyés et reçus ###
 
