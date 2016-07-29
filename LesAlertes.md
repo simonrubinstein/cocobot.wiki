@@ -166,7 +166,7 @@ Le fichier texte doit se trouver dans le répertoire « ~/cocobot/conf » et com
 
 La section `<RiveScript>` sert à déclarer le gestionnaire de l'alerte pouvant répondre aux Internautes ayant envoyés des messages au robot connecté. Le langage RiveScript est utilisé, ce langage de script est destiné à faciliter le développement de chatbots interactifs.
 
-Exemple d'alerte répondant aux messages des pseudos femmes. Dans la condition, la propriété de l'utilisateur _isMessageWasSent_ est testé pour savoir si l'utilisateur a envoyé un message au robot :+1: 
+Exemple d'alerte répondant aux messages des pseudos femmes. Dans la condition, la propriété de l'utilisateur _isMessageWasSent_ est testé pour savoir si l'utilisateur a envoyé un message au robot : 
 
 ```
   <alert>
