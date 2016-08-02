@@ -45,3 +45,9 @@ L'action  « write » crée un bot qui va écrire à un utilisateur connecté. 
 <pre>
 ./cocoweb.pl -i 30925 -a write -m "Hello" 
 </pre>
+
+On peut répéter le nombre de fois que le message sera écrit avec l'option « -w » et le nombre de bots créés pour envoyer le message. Exemple, cette ligne créera successivement dix bots de femmes de 37 ans qui écriront deux fois la phrase « hello » à l'utilisateur identifié par le  _mynickID_ « 218530 » :
+<pre>
+./cocoweb.pl -s W -y 37 -i 218530 -a write -m "Hello" -w 2 -x 10
+</pre>
+
