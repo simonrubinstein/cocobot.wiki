@@ -140,7 +140,7 @@ Si vous voyez un résultat semblable à cette capture d'écran, alors le script 
 ![tail-f-log.png](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/saveLoggedUserInDatabase/tail-f-log.png)
 
 
-Taper CTRL + C pour stopper la [commande tail](http://fr.wikipedia.org/wiki/Tail_%28Unix%29). Et maintenant vous pouvez utiliser la commande « db-search.pl » pour consulter la base de données.
+Taper CTRL + C pour stopper la [commande tail](http://fr.wikipedia.org/wiki/Tail_%28Unix%29). Et maintenant vous pouvez utiliser la commande « [db-search.pl](dbSearch) » pour consulter la base de données.
 
 Exemple cette commande affiche les pseudos femmes actuellement connectés sur le tchat :
 ```
