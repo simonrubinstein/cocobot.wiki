@@ -36,9 +36,9 @@ git clone https://github.com/simonrubinstein/cocobot.git
 
 ## Créer la base de données MySQL ##
 
-La base de données MySQL utilisée dans l'exemple est la base de données « test ». Cette base de données est créée par défaut à l'installation de MySQL. L'utilisateur de la base de données aura le même nom, c'est à dire « test » et le mot de passe sera « Gim9p6gW ». Ces trois paramètres peuvent être changés dans le fichier de configuration.
+La base de données MySQL utilisée dans l'exemple est la base de données « test ». Cette base de données était créée par défaut à l'installation des précédentes version de MySQL, ce n'est plus le cas avec la version 5.7 de MySQL. L'utilisateur de la base de données aura le même nom, c'est à dire « test » et le mot de passe sera « Gim9p6gW ». Ces trois paramètres peuvent être changés dans le fichier de configuration.
 
-Taper les quatre commandes suivants dans Terminal pour créer l'utilisateur MySQL « test » :
+Taper les quatre commandes suivants dans Terminal pour créer la base de données « test » et son utilisateur MySQL « test » :
 ```
 mysql -u root -ptoto mysql
 CREATE DATABASE test;
