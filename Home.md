@@ -43,7 +43,7 @@ Le script « cocoweb.pl » est la première version développée est une command
 
   * **bot-test.pl** : crée juste un bot connecté.
   * **checks-if-nickname-is-offline.pl** : crée un bot et vérifie qu'un pseudo donné est hors-ligne.
-  * **db-search.pl** : recherche dans la base de données enregistrés par le script « save-logged-user-in-database.pl ».
+  * **[db-search.pl](dbSearch)** : recherche dans la base de données enregistrés par le script « save-logged-user-in-database.pl ».
   * **get-amiz.pl** : crée un bot et affiche la liste des amis de ce bot.
   * **list-users.pl** : créé un bot et afficher la liste des utilisateurs connectés sur le tchat.
   * **loop-requests-report-abuse.pl** : crée des bots en boucle qui lancent des rapports d'abus sur un utilisateur connecté.
