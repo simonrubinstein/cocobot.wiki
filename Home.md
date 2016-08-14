@@ -35,7 +35,7 @@ La deuxième version se compose d'une suite de scripts réécrites pour être pl
 
 ### Première version du script « cocoweb.pl » ###
 
-Le script « cocoweb.pl » est la première version développée est une commande autonome, sans bibliothèques externes, prenant une multitude d'options en paramètres. 
+Le script « [cocoweb.pl](cocoweb) » est la première version développée est une commande autonome, sans bibliothèques externes, prenant une multitude d'options en paramètres. 
 
 ### Deuxième version modulaires des script ###
 
