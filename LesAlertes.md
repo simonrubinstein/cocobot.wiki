@@ -92,8 +92,7 @@ Voici par exemple une alerte utilisant le gestionnaire d'alerte _XMPP_ précéde
 
 Voici à quoi ressemble l'alerte envoyée quand l'utilisateur avec le code de vote « nst » est connecté sur le site « Coco.fr » :
 
-![Alerte affichée dans le client Pidgin](http://cocobot.googlecode.com/svn/wiki/alerts/alert-cocobot-mmechat.jpg)
-(https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/alerts/alert-cocobot-rocknswing.png)
+![Alerte affichée dans le client Pidgin](https://raw.githubusercontent.com/simonrubinstein/cocobot/master/docs/images/alerts/alert-cocobot-rocknswing.png)
 L'alerte a été envoyée à une personne qui a configuré le client de messagerie instantané [Pidgin](http://fr.wikipedia.org/wiki/Pidgin_(logiciel)) sous [Ubuntu Linux 16.04](http://fr.wikipedia.org/wiki/Ubuntu).
 
 Pour que le client Pidgin fonctionne avec un compte GMail, vous devez aller sur la page « https://myaccount.google.com/security?pli=1#signin », dans la la section  « Connexion et sécurité » et sous-section « Se connecter à Google », tout en bas de la page, et désactiver l'option « Paramètre "Autoriser les applications moins sécurisées" désactivé ».  
