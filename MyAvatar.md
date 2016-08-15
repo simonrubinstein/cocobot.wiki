@@ -60,6 +60,7 @@ Une fois la demande d'ajout en liste d'amis possible, le fichier est déplacé d
 
 Pour valider le profile précédent on peut lancer le script comme suit : 
 ```
+./validate-myavatars.pl -v -i  358074 -s M
 ``` 
 
 Pour reprendre notre exemple précédent,  une fois validé le fichier a été déplacé :  
