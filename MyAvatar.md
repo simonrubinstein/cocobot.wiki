@@ -19,6 +19,12 @@ Trois scripts sont disponbiles pour générer des couples « myavatar » et «
 
 Le script « create-myavatars.pl » crée des couples « myavatar » et « mypass » stockés dans le répertoire « var/myavatar/new ».
 
+Exemple de création d'un couple « myavatar » et « mypass » :
+```
+cd cocobot/scripts/
+./create-myavatars.pl
+```
+
 Dans l'exemple précédent, le fichier a été créé à cet endroit :
 ```
 ls -lrt myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
@@ -35,4 +41,9 @@ cat myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
 2016-08-15 15:39:56
 2016-08-15 15:39:56
 1
-````
+```
+
+L'option « -x » permet de créer plusieurs couples « myavatar » et « mypass », exemple de création de dix « myavatar » :
+```
+./create-myavatars.pl -x 10
+```
