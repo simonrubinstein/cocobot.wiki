@@ -63,14 +63,18 @@ Pour valider le profile précédent on peut lancer le script comme suit :
 ./validate-myavatars.pl -v -i  358074 -s M
 ``` 
 
-Pour reprendre notre exemple précédent,  une fois validé le fichier a été déplacé :  
+Le script va créer des bots de sexe masculin successivement avec les valeurs « myavatar » et « mypass » trouvés dans le répertoire « var/myavatar/new ». Le bot va ensuite lancer une demande d'ajout en liste d'amis à l'utilisateur qui possède la valeur « mynickID » « 358074 » et lui écrire un message tant que le profil sera considéré trop récent. Une fois le profil validé, le fichier sera déplacé dans le répertoire « vat/myavatar/run »
+
+Ensuite le script créera un nouveau bot avec la valeur « myavatar » et « mypass » suivante si elle existe, sinon le script s'arrêtera. Dans notre cas il n'existe qu'un seul profil à valider, donc un seul bot sera créé.
+
+Pour reprendre notre exemple précédent, une fois validé le fichier a été déplacé à dans ce répertoire :  
 ```
-ls -l myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
--rw-rw-r-- 1 simon simon 42 août  15 17:05 myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
+ls -l var/myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+-rw-rw-r-- 1 simon simon 42 août  15 17:05 var/myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
 ```
 Et le fichier a été mis à jour :
 ```
-cat myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+cat var/myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
 2016-08-15 15:39:56
 2016-08-15 17:05:22
 2
