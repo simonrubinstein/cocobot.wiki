@@ -25,6 +25,8 @@ cd cocobot/scripts/
 ./create-myavatars.pl
 ```
 
+Le script va créer un bot en utilisant une valeur « myavatar »  aléatoire et va attendre que le serveur retourne une valeur « mypass ». Une fois cette valeur récupérée un fichier sera créé dans le répertoire « var/myavatar/new »
+
 Dans l'exemple précédent, le fichier a été créé à cet endroit :
 ```
 ls -lrt myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
@@ -52,6 +54,6 @@ L'option « -x » permet de créer plusieurs couples « myavatar » et « my
 
 Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs représentés par des couples « myavatar » et « mypass », ne peuvent pas demander à un autre utilisateur en amis avant une vingtaine de minutes. Quand le profil est trop récent, le message « Vous devez avoir un profil plus ancien pour ajouter des amiz. Patientez ou demandez a votre correspondant de vous ajouter en amiz » est retourné à une demande d'ajout à la liste d'amis.
 
-Le script « validate-myavatars.pl » va utiliser les couples « myavatar » et « mypass » du répertoire  « var/myavatar/new » et va lancer des demandes d'amis à un utilisateur donné jusqu'à ce que l'action soit possible. 
+Le script « validate-myavatars.pl » va créé un bot en utilisant les couples « myavatar » et « mypass » du répertoire  « var/myavatar/new », puis lancer des demandes d'amis à un utilisateur donné jusqu'à ce que l'action soit possible. 
 
 Une fois la demande d'ajout en liste d'amis possible, le fichier est déplacé du répertoire « var/myavatar/new » au répertoire « var/myavatar/run ».  
