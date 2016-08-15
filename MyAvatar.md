@@ -58,6 +58,10 @@ Le script « validate-myavatars.pl » va créé un bot en utilisant les couple
 
 Une fois la demande d'ajout en liste d'amis possible, le fichier est déplacé du répertoire « var/myavatar/new » au répertoire « var/myavatar/run ».  
 
+Pour valider le profile précédent on peut lancer le script comme suit : 
+```
+``` 
+
 Pour reprendre notre exemple précédent,  une fois validé le fichier a été déplacé :  
 ```
 ls -l myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
