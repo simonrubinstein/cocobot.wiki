@@ -57,3 +57,16 @@ Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs
 Le script « validate-myavatars.pl » va créé un bot en utilisant les couples « myavatar » et « mypass » du répertoire  « var/myavatar/new », puis lancer des demandes d'amis à un utilisateur donné jusqu'à ce que l'action soit possible. 
 
 Une fois la demande d'ajout en liste d'amis possible, le fichier est déplacé du répertoire « var/myavatar/new » au répertoire « var/myavatar/run ».  
+
+Pour reprendre notre exemple précédent,  une fois validé le fichier a été déplacé :  
+```
+ls -l myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+-rw-rw-r-- 1 simon simon 42 août  15 17:05 myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
+```
+Et le fichier a été mis à jour :
+```
+cat myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+2016-08-15 15:39:56
+2016-08-15 17:05:22
+2
+```
