@@ -52,7 +52,7 @@ L'option « -x » permet de créer plusieurs couples « myavatar » et « my
 
 ## validate-myavatars.pl ##
 
-Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs représentés par des couples « myavatar » et « mypass », ne peuvent pas demander à un autre utilisateur en amis avant une vingtaine de minutes. Quand le profil est trop récent, le message « Vous devez avoir un profil plus ancien pour ajouter des amiz. Patientez ou demandez a votre correspondant de vous ajouter en amiz » est retourné à une demande d'ajout à la liste d'amis.
+Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs représentés par des couples « myavatar » et « mypass », ne peuvent pas demander à un autre utilisateur en amis avant une vingtaine de minutes. Quand le profil est trop récent, le message « _Vous devez avoir un profil plus ancien pour ajouter des amiz. Patientez ou demandez a votre correspondant de vous ajouter en amiz_ » est retourné à une demande d'ajout à la liste d'amis.
 
 Le script « validate-myavatars.pl » va créé un bot en utilisant les couples « myavatar » et « mypass » du répertoire  « var/myavatar/new », puis lancer des demandes d'amis à un utilisateur donné jusqu'à ce que l'action soit possible. 
 
@@ -70,3 +70,5 @@ cat myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
 2016-08-15 17:05:22
 2
 ```
+
+Cependant, bien que validé, il n y a aucune garantie qu'à la prochaine utilisation de ce profil on obtienne pas le même message « _Vous devez avoir un profil plus ancien..._ ».
