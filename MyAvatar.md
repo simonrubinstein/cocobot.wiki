@@ -82,12 +82,12 @@ cat var/myavatar/run/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
 
 Cependant, bien que validé, il n y a aucune garantie qu'à la prochaine utilisation de ce profil on obtienne pas le même message « _Vous devez avoir un profil plus ancien..._ ».
 
-Le script possède les options suivantes :
-* -R Parfois un profil retourne le message « compte restreint », dans ce cas la validation est abandonnée. Cette option permet de continuer la validation des comptes restreints.
-* -N Les profils à valider viennent du répertoire « var/myavatar/new » par défaut. L'option « -N » revalide les profils du répertoire « « var/myavatar/run » qui ont déjà été validés.
-* -K Ignore les messages « _Vous devez avoir un profil plus ancien..._ ». Donc ne réalise pas l'opération de validation. Cette option est utilisée conjointement avec l'option « -N ».
-* -W Envoi toujours un message avant la demande d'ajout en liste d'amis.
-* -m Message à envoyer à l'utilisateur. Par défaut le nom du script « validate-myavatars.pl » est envoyé suivit d'un compteur.
+Le script possède plusieurs options, dont les options suivantes :
+* **-R **: Parfois un profil retourne le message « compte restreint », dans ce cas la validation est abandonnée. Cette option permet de continuer la validation des comptes restreints.
+* **-N** : Les profils à valider viennent du répertoire « var/myavatar/new » par défaut. L'option « -N » revalide les profils du répertoire « « var/myavatar/run » qui ont déjà été validés.
+* **-K** : Ignore les messages « _Vous devez avoir un profil plus ancien..._ ». Donc ne réalise pas l'opération de validation. Cette option est utilisée conjointement avec l'option « -N ».
+* **-W** : Envoi toujours un message avant la demande d'ajout en liste d'amis.
+* **-m** : Message à envoyer à l'utilisateur. Par défaut le nom du script « validate-myavatars.pl » est envoyé suivit d'un compteur.
 
 
 
