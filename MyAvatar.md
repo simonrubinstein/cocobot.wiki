@@ -29,7 +29,7 @@ Le script va créer un bot en utilisant une valeur « myavatar »  aléatoire 
 
 Dans l'exemple précédent, le fichier a été créé à cet endroit :
 ```
-ls -lrt var/myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+ls -l var/myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
 -rw-rw-r-- 1 simon simon 42 août  15 15:39 var/myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
 ```
 Le fichier contient une information par ligne : 
