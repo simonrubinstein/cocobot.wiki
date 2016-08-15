@@ -19,6 +19,20 @@ Trois scripts sont disponbiles pour générer des couples « myavatar » et «
 
 Le script « create-myavatars.pl » crée des couples « myavatar » et « mypass » stockés dans le répertoire « var/myavatar/new ».
 
+Dans l'exemple précédent, le fichier a été créé à cet endroit :
+```
+ls -lrt myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+-rw-rw-r-- 1 simon simon 42 août  15 15:39 myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK
+```
+Le fichier contient une information par ligne : 
+* la date de création du fichier ;
+* la date de mise à jour du fichier ;
+* un compteur du nombre d'utilisation.
 
- 
-
+Exemple :
+```
+cat myavatar/new/100/634/212/100634212WKBYEDPEQDFGSVRBTRXK 
+2016-08-15 15:39:56
+2016-08-15 15:39:56
+1
+````
