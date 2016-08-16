@@ -6,7 +6,7 @@ Exemple :
 * myavatar : 100634212
 * mypass : WKBYEDPEQDFGSVRBTRXK
 
-À la première connexion, une valeur de « myavatar » est choisie aléatoirement entre 100 000 000 et 990 000 000. Le serveur retourne la valeur « mypass » au bout d'une vingtaine de secondes. Les valeurs « myavatar » et « mypass » sont concaténées et stockées dans un cookie « samedi » du navigateur de l'utilisateur et réutilisés à la prochaine connexion, à moins que l'utilisateur utilise la navigation privée. Pour l'exemple donné, la valeur du cookie « samedi » sera « 100634212WKBYEDPEQDFGSVRBTRXK ».
+À la première connexion, une valeur de « myavatar » est choisie aléatoirement entre 100 000 000 et 990 000 000. Le serveur retourne la valeur « mypass » au bout d'une vingtaine de secondes. Les valeurs « myavatar » et « mypass » sont ensuite concaténées et stockées dans un cookie navigateur appelé « samedi » et réutilisées à la prochaine connexion, à moins que l'utilisateur utilise la navigation privée. Pour l'exemple donné, la valeur du cookie « samedi » sera « 100634212WKBYEDPEQDFGSVRBTRXK ».
 
 À noter qu'à une valeur « myavatar » ne peut correspondre qu'une valeur « mypass ». Si à la première connexion la valeur « myavatar » choisie aléatoirement est déjà utilisée cela provoquera un bug.
 
@@ -52,7 +52,7 @@ L'option « -x » permet de créer plusieurs couples « myavatar » et « my
 
 ## validate-myavatars.pl ##
 
-Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs représentés par des couples « myavatar » et « mypass », ne peuvent pas demander à un autre utilisateur en amis avant une vingtaine de minutes. Quand le profil est trop récent, le message « _Vous devez avoir un profil plus ancien pour ajouter des amiz. Patientez ou demandez a votre correspondant de vous ajouter en amiz_ » est retourné à une demande d'ajout à la liste d'amis.
+Les utilisateurs créés par le script « create-myavatars.pl », utilisateurs représentés par des couples « myavatar » et « mypass », ne peuvent pas demander à un autre utilisateur en ami avant une vingtaine de minutes. Quand un profil est trop récent, le message « _Vous devez avoir un profil plus ancien pour ajouter des amiz. Patientez ou demandez a votre correspondant de vous ajouter en amiz_ » est retourné à une demande d'ajout à la liste d'amis.
 
 Le script « validate-myavatars.pl » va créé un bot en utilisant les couples « myavatar » et « mypass » du répertoire  « var/myavatar/new », puis lancer des demandes d'amis à un utilisateur donné jusqu'à ce que l'action soit possible. 
 
