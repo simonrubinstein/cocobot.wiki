@@ -90,6 +90,7 @@ Le script possède plusieurs options, dont les options suivantes :
 * **-m** : Message à envoyer à l'utilisateur. Par défaut le nom du script « validate-myavatars.pl » est envoyé suivi d'un compteur.
 
 ## create-myavatars-list.pl ## 
+## create-myavatars.pl ##
 
 Ce script créé un fichier « var/myavatar/list.txt » avec la liste de tous les les valeurs « myavatar » et « mypass » contenues dans les fichiers du répertoire « var/myavatar/run ». 
 
