@@ -89,6 +89,9 @@ Le script possède plusieurs options, dont les options suivantes :
 * **-W** : Envoi toujours un message avant la demande d'ajout en liste d'amis.
 * **-m** : Message à envoyer à l'utilisateur. Par défaut le nom du script « validate-myavatars.pl » est envoyé suivi d'un compteur.
 
+##  create-myavatars-list.pl ## 
 
+Ce script créé un fichier « var/myavatar/list.txt » avec la liste de tous les les valeurs « myavatar » et « mypass » contenues dans les fichiers du répertoire « var/myavatar/run ». 
 
+Ce fichier peut-être utilisé avec l'option « -M » de certains scripts.
 
