@@ -41,7 +41,7 @@ La base de données MySQL utilisée dans l'exemple est la base de données « te
 Taper les quatre commandes suivants dans Terminal pour créer la base de données « test » et son utilisateur MySQL « test » :
 ```
 mysql -u root -ptoto mysql
-CREATE DATABASE test;
+CREATE DATABASE test DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;
 GRANT ALL PRIVILEGES ON `test`.* TO test@"localhost" IDENTIFIED BY 'Gim9p6gW';
 FLUSH PRIVILEGES;
 exit
